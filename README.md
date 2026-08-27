@@ -1,16 +1,81 @@
-## Hi there 👋
+# Hi, I'm Shagun Pathak 👋
 
-<!--
-**shagunpathak1508-create/shagunpathak1508-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE (AI/ML) Student | Developer | Hackathon Enthusiast 🚀
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about **software development and building practical solutions to real-world problems**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into working projects, participating in hackathons, and continuously learning new technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+* C
+* Python
+* Java
+
+**Web Development**
+
+* HTML & CSS
+* React
+* Next.js
+* Tailwind CSS
+
+**AI / ML & Data**
+
+* Python
+* Data Analysis
+* AI APIs
+
+**Tools & Platforms**
+
+* Git & GitHub
+* Firebase
+* Vercel
+* VS Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🆘 eMadad
+
+A digital platform designed to help users access and manage emergency assistance more efficiently, connecting people with relevant support when they need it most.
+
+**Tech:** React • Node.js • Firebase
+
+### 🚦 Smart Traffic Flow Optimizer
+
+A smart traffic management solution that analyzes traffic density, optimizes vehicle movement, and recommends alternate routes to reduce congestion.
+
+**Tech:** React • AI/ML • Data Analysis
+
+### 🕸️ SpiderNet
+
+A crime analysis and prediction platform that visualizes crime patterns and provides insights from historical crime data to support better understanding of crime trends.
+
+**Tech:** Python • Streamlit • Machine Learning • Data Analysis
+
+---
+
+## 🏆 What I'm Currently Doing
+
+* 🚀 Participating in hackathons and technical competitions
+* 📚 Improving my Data Structures & Algorithms skills
+* 🤖 Exploring AI/ML and intelligent applications
+* 🌱 Learning something new every day
+
+---
+
+## 📊 GitHub
+
+I'm using GitHub to document my learning journey, projects, experiments, and everything I'm building along the way.
+
+### Let's Connect 🤝
+
+I'm always open to **collaborating on interesting projects, hackathons, and ideas**.
+
+**Keep building. Keep learning. 🚀**
+
