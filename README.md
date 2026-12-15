@@ -1,6 +1,6 @@
 # Hi, I'm Shagun Pathak 👋
 
-### CSE (AI/ML) Student | Developer | Hackathon Enthusiast 🚀
+### CSE (AI/ML) Student | Developer | Hackathon Enthusiast 🌟 
 
 I'm a Computer Science student passionate about **software development and building practical solutions to real-world problems**.
 
@@ -12,16 +12,15 @@ I enjoy turning ideas into working projects, participating in hackathons, and co
 
 **Languages**
 
-* C
-* Python
 * Java
+* Python
+* C
 
 **Web Development**
 
 * HTML & CSS
-* React
+* FastAPI
 * Next.js
-* Tailwind CSS
 
 **AI / ML & Data**
 
@@ -63,8 +62,9 @@ A crime analysis and prediction platform that visualizes crime patterns and prov
 ## 🏆 What I'm Currently Doing
 
 * 🚀 Participating in hackathons and technical competitions
+* 📚 Learning Programming Languages
 * 📚 Improving my Data Structures & Algorithms skills
-* 🤖 Exploring AI/ML and intelligent applications
+* 🤖 Exploring AI/ML based applications
 * 🌱 Learning something new every day
 
 ---
